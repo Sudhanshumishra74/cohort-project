@@ -6,25 +6,66 @@
   <title>Utility Landing Page</title>
 </head>
 
-<body class="bg-gray">
+<body class="bg-dark">
 
   <!-- Navbar -->
-  <div class="bg-white border p-5 flex justify-between items-center">
-    <h1 class="text-xl font-bold">MyBrand</h1>
+  <div class="bg-light p-5 flex justify-between items-center rounded border border-gray">
+    <h1 class="text-xl font-bold text-dark">MyBrand</h1>
     <ul class="flex">
-      <li class="m-10">Home</li>
-      <li class="m-10">About</li>
-      <li class="m-10">Contact</li>
+      <li class="m-10 text-dark hover:text-primary">Home</li>
+      <li class="m-10 text-dark hover:text-primary">About</li>
+      <li class="m-10 text-dark hover:text-primary">Contact</li>
     </ul>
   </div>
 
   <!-- Hero Section -->
   <div class="container flex flex-col items-center justify-center h-screen text-center">
-    <h1 class="text-3xl font-bold mb-20">Build Faster with Utility CSS</h1>
-    <p class="text-gray mb-20">
+    <h1 class="text-3xl font-bold mb-20 text-white">Build Faster with Utility CSS</h1>
+    <p class="text-white mb-20">
       Create modern UI without writing custom CSS every time.
     </p>
-    <button class="btn btn-blue hover:bg-red">Get Started</button>
+    <button class="btn btn-purple hover:bg-pink">Get Started</button>
+  </div>
+
+  <!-- Features Section -->
+  <div class="container py-20">
+    <h2 class="text-2xl font-bold text-center mb-20 text-indigo">Features</h2>
+    <div class="grid grid-cols-3 gap-10">
+      <div class="bg-purple p-20 rounded text-center text-white">
+        <h3 class="text-xl font-bold mb-10">Fast Development</h3>
+        <p>Build components quickly with utility classes.</p>
+      </div>
+      <div class="bg-pink p-20 rounded text-center text-white">
+        <h3 class="text-xl font-bold mb-10">Responsive Design</h3>
+        <p>Mobile-first approach with responsive utilities.</p>
+      </div>
+      <div class="bg-teal p-20 rounded text-center text-white">
+        <h3 class="text-xl font-bold mb-10">Customizable</h3>
+        <p>Easily extend and customize your utility system.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials Section -->
+  <div class="bg-light py-20">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-20 text-pink">What Our Users Say</h2>
+      <div class="grid grid-cols-2 gap-10">
+        <div class="bg-orange p-20 rounded text-white">
+          <p class="mb-10">"This utility system saved me hours of development time!"</p>
+          <p class="font-bold">- Developer A</p>
+        </div>
+        <div class="bg-cyan p-20 rounded text-white">
+          <p class="mb-10">"Easy to use and highly customizable. Love the colors!"</p>
+          <p class="font-bold">- Designer B</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="bg-dark text-white p-40 text-center">
+    <p>&copy; 2024 MyBrand. All rights reserved.</p>
   </div>
 
   <script src="script.js"></script>
